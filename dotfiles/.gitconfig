@@ -14,3 +14,5 @@
 	enabled = true
 [push]
 	autoSetupRemote = true
+[include]
+	path = ~/.gitconfig.local
